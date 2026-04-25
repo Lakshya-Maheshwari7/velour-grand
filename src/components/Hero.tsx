@@ -73,13 +73,11 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 1.0 }}
-          className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4 text-xs md:text-sm text-white/80 font-light tracking-widest uppercase"
+          className="mt-8 sm:mt-12 mb-[60px] flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 text-[10px] sm:text-xs md:text-sm text-white/80 font-light tracking-widest uppercase"
         >
           <span>Check-in: 2:00 PM</span>
           <span className="hidden sm:inline text-gold">|</span>
           <span>Check-out: 11:00 AM</span>
-          <span className="hidden sm:inline text-gold">|</span>
-          <span>24/7 Front Desk</span>
         </motion.div>
       </div>
 

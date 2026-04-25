@@ -72,7 +72,7 @@ export default function Rooms() {
   };
 
   return (
-    <section id="rooms" className="py-24 bg-[#070b24] scroll-mt-20">
+    <section id="rooms" className="py-12 md:py-24 bg-[#070b24] scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-0">
         <div className="text-center mb-16">
           <motion.h4

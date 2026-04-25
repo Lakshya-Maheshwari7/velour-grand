@@ -14,7 +14,7 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-24 bg-[#070b24] scroll-mt-20">
+    <section id="contact" className="py-12 md:py-24 bg-[#070b24] scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row gap-16">
           <motion.div
@@ -102,9 +102,11 @@ export default function Contact() {
               </div>
 
               <div className="mt-8 flex flex-col items-center sm:items-start">
-                <div className="flex items-center gap-2 py-2 px-4 rounded-full bg-gold/10 text-gold border border-gold/30 mb-4 w-max mx-auto md:mx-0">
-                  <CheckCircle2 size={16} />
-                  <span className="text-xs uppercase tracking-widest font-semibold">Best Price Guarantee — Book Direct & Save</span>
+                <div className="inline-flex flex-wrap items-center justify-center md:justify-start gap-2 py-2 px-4 mx-2 md:mx-0 rounded-full bg-gold/10 text-gold border border-gold/30 mb-4 max-w-full">
+                  <CheckCircle2 size={16} className="flex-shrink-0" />
+                  <span className="text-[10px] sm:text-xs uppercase tracking-widest font-semibold text-center">
+                    Best Price Guarantee — Book Direct & Save
+                  </span>
                 </div>
                 <button type="submit" className="w-full py-4 bg-gold text-deep-navy uppercase tracking-widest font-semibold hover:bg-white transition-colors duration-300">
                   Submit Request

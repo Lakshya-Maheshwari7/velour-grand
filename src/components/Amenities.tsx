@@ -14,7 +14,7 @@ const amenities = [
 
 export default function Amenities() {
   return (
-    <section id="amenities" className="py-24 bg-deep-navy scroll-mt-20">
+    <section id="amenities" className="py-12 md:py-24 bg-deep-navy scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <motion.h4
@@ -36,7 +36,7 @@ export default function Amenities() {
           </motion.h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-16">
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-x-6 gap-y-12 md:gap-x-12 md:gap-y-16">
           {amenities.map((item, index) => (
             <motion.div
               key={item.name}

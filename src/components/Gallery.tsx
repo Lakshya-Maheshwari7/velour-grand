@@ -19,7 +19,7 @@ const images = [
 
 export default function Gallery() {
   return (
-    <section id="gallery" className="py-24 bg-[#070b24] scroll-mt-20">
+    <section id="gallery" className="py-12 md:py-24 bg-[#070b24] scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <motion.h4
@@ -41,7 +41,7 @@ export default function Gallery() {
           </motion.h2>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-4">
           {images.map((src, index) => (
             <motion.div
               key={index}
