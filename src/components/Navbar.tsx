@@ -86,7 +86,13 @@ export default function Navbar() {
                 <a
                   key={link.name}
                   href={link.href}
-                  onClick={() => setIsOpen(false)}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    setIsOpen(false);
+                    setTimeout(() => {
+                      document.querySelector(link.href)?.scrollIntoView({ behavior: "smooth" });
+                    }, 100);
+                  }}
                   className="block text-center text-lg uppercase tracking-widest hover:text-gold transition-colors duration-300"
                 >
                   {link.name}
@@ -95,7 +101,13 @@ export default function Navbar() {
               <div className="pt-4 flex justify-center">
                 <a
                   href="#contact"
-                  onClick={() => setIsOpen(false)}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    setIsOpen(false);
+                    setTimeout(() => {
+                      document.querySelector("#contact")?.scrollIntoView({ behavior: "smooth" });
+                    }, 100);
+                  }}
                   className="px-8 py-3 border border-gold text-gold hover:bg-gold hover:text-deep-navy transition-all duration-300 uppercase tracking-widest"
                 >
                   Book Now

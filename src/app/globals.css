@@ -44,3 +44,60 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #b59542;
 }
+
+/* ─── Contact Form Inputs ─────────────────────────────── */
+.contact-input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(201, 168, 76, 0.35);
+  padding-bottom: 8px;
+  color: #fff;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.contact-input:focus {
+  border-bottom-color: #c9a84c;
+  box-shadow: 0 4px 8px -4px rgba(201, 168, 76, 0.5);
+}
+
+/* ─── Shimmer Submit Button ───────────────────────────── */
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position:  200% center; }
+}
+
+.contact-submit-btn {
+  position: relative;
+  overflow: hidden;
+  background: #c9a84c;
+  color: #0a0f2e;
+  cursor: pointer;
+  border: none;
+  transition: background 0.3s;
+}
+
+.contact-submit-btn::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.45) 50%,
+    transparent 80%
+  );
+  background-size: 200% 100%;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.contact-submit-btn:hover::after {
+  opacity: 1;
+  animation: shimmer 0.75s linear infinite;
+}
+
+.contact-submit-btn:hover {
+  background: #d4b55a;
+}
